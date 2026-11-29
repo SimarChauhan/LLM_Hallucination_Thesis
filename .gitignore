@@ -45,6 +45,7 @@ logs/
 
 # Generated binary artifacts
 *.pdf
+!Simranjeet_Singh_Thesis.pdf
 *.png
 *.jpg
 *.jpeg

@@ -4,7 +4,7 @@ This repository contains the code, configurations, and curated artifacts used in
 
 **Measuring Self-Consistent Errors in Large Language Models and Detecting Them via Proxy Cross-Model Probing**
 
-The manuscript/PDF is submitted separately. This repository is for **analysis and reproducibility**.
+The final undergraduate thesis manuscript is included in [Simranjeet_Singh_Thesis.pdf](Simranjeet_Singh_Thesis.pdf), alongside the code and curated artifacts for **analysis and reproducibility**.
 
 ## Thesis Objectives Covered
 
@@ -104,7 +104,7 @@ By default this also runs `scripts/summarize_synced_wb_probe_runs.py` into `<des
 
 ## Notes
 
-- Generated PDFs, LaTeX build artifacts, caches, and temporary files are intentionally excluded.
+- The final thesis PDF (`Simranjeet_Singh_Thesis.pdf`) is included; other generated PDFs, LaTeX build artifacts, caches, and temporary files are intentionally excluded.
 - Artifacts needed to audit and reproduce reported numbers are retained.
 - Full API reruns may require credentials, compute time, and external model availability.
 
